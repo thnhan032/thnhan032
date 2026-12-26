@@ -1,4 +1,4 @@
-![Hi, I'm Nhan. Full-stack engineer working on AI search in Vietnam. A rainy night at my desk with three coding companions.](./night-shift.svg)
+![Hi, I'm Nhan. Full-stack engineer at a desk overlooking the city on a rainy night.](./night-shift.svg?v=5ecde38)
 
 ### ⚡ Currently
 
