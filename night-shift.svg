@@ -9,7 +9,7 @@
 @media (prefers-reduced-motion:no-preference){
 .tw{animation:pulse 3s steps(6) infinite}.shine{animation:pulse 1.7s steps(4) infinite}
 .rain{animation:rain 1.2s steps(24) infinite}.slow{animation:rain 2.4s steps(24) infinite}
-.caret{animation:pulse 1s steps(1) infinite}.typing{animation:type 2s steps(3) infinite}
+.typing{animation:type 2s steps(3) infinite}
 .steam{animation:steam 2.4s steps(8) infinite}
 }
 </style>
@@ -199,7 +199,6 @@
 <g transform="translate(18 28) scale(2.25)">
 <path fill="#f8eff6" d="M0 0h1v1h-1zM4 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM0 3h5v1h-5zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM8 0h1v1h-1zM7 2h2v1h-2zM8 3h1v1h-1zM8 4h1v1h-1zM8 5h1v1h-1zM7 6h3v1h-3zM13 5h2v1h-2zM13 6h2v1h-2zM13 7h1v1h-1zM12 8h1v1h-1zM19 0h5v1h-5zM21 1h1v1h-1zM21 2h1v1h-1zM21 3h1v1h-1zM21 4h1v1h-1zM21 5h1v1h-1zM19 6h5v1h-5zM26 0h2v1h-2zM26 1h2v1h-2zM26 2h1v1h-1zM30 2h2v1h-2zM33 2h1v1h-1zM30 3h1v1h-1zM32 3h1v1h-1zM34 3h1v1h-1zM30 4h1v1h-1zM32 4h1v1h-1zM34 4h1v1h-1zM30 5h1v1h-1zM32 5h1v1h-1zM34 5h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM39 0h1v1h-1zM43 0h1v1h-1zM39 1h2v1h-2zM43 1h1v1h-1zM39 2h2v1h-2zM43 2h1v1h-1zM39 3h1v1h-1zM41 3h1v1h-1zM43 3h1v1h-1zM39 4h1v1h-1zM42 4h2v1h-2zM39 5h1v1h-1zM42 5h2v1h-2zM39 6h1v1h-1zM43 6h1v1h-1zM45 0h1v1h-1zM45 1h1v1h-1zM45 2h4v1h-4zM45 3h1v1h-1zM49 3h1v1h-1zM45 4h1v1h-1zM49 4h1v1h-1zM45 5h1v1h-1zM49 5h1v1h-1zM45 6h1v1h-1zM49 6h1v1h-1zM52 2h3v1h-3zM55 3h1v1h-1zM52 4h4v1h-4zM51 5h1v1h-1zM55 5h1v1h-1zM52 6h4v1h-4zM57 2h4v1h-4zM57 3h1v1h-1zM61 3h1v1h-1zM57 4h1v1h-1zM61 4h1v1h-1zM57 5h1v1h-1zM61 5h1v1h-1zM57 6h1v1h-1zM61 6h1v1h-1z" />
 </g>
-<rect x="159.75" y="29" width="3" height="15" fill="#67fcd7" class="caret"/>
 <g font-family="DejaVu Sans Mono,monospace" shape-rendering="geometricPrecision">
 <text x="18" y="18" font-size="5.6" font-weight="bold" fill="#89f4d4" letter-spacing="1.1">&gt;_ THNHAN032</text>
 <text x="18" y="59" font-size="8.6" font-weight="bold" fill="#ccc9ff">Full-stack engineer</text>
