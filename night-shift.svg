@@ -1,16 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="348" viewBox="0 0 400 116" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
 <title id="title">Hi, I'm Nhan</title>
-<desc id="desc">A rainy night at my desk in Vietnam. Three little coding companions keep me company as I work on AI search tools.</desc>
+<desc id="desc">A rainy night at my desk overlooking the city.</desc>
 <style>
 @keyframes pulse{50%{opacity:.28}}
-@keyframes blink{0%,46%,51%,100%{opacity:1}47%,50%{opacity:0}}
-@keyframes drift{50%{transform:translateY(-2px)}}
 @keyframes rain{to{transform:translate(-12px,48px)}}
 @keyframes type{50%{transform:translateX(6px)}}
 @keyframes steam{0%{opacity:0}30%{opacity:.8}100%{transform:translate(2px,-8px);opacity:0}}
 @media (prefers-reduced-motion:no-preference){
 .tw{animation:pulse 3s steps(6) infinite}.shine{animation:pulse 1.7s steps(4) infinite}
-.bob{animation:drift 3s steps(2) infinite}.eyes{animation:blink 4s infinite}
 .rain{animation:rain 1.2s steps(24) infinite}.slow{animation:rain 2.4s steps(24) infinite}
 .caret{animation:pulse 1s steps(1) infinite}.typing{animation:type 2s steps(3) infinite}
 .steam{animation:steam 2.4s steps(8) infinite}
@@ -206,45 +203,10 @@
 <g font-family="DejaVu Sans Mono,monospace" shape-rendering="geometricPrecision">
 <text x="18" y="18" font-size="5.6" font-weight="bold" fill="#89f4d4" letter-spacing="1.1">&gt;_ THNHAN032</text>
 <text x="18" y="59" font-size="8.6" font-weight="bold" fill="#ccc9ff">Full-stack engineer</text>
-<text x="18" y="70" font-size="6.2" fill="#b0b5e4" letter-spacing=".7">AI SEARCH  /  VIETNAM</text>
 </g>
 <use xlink:href="#star" x="126" y="18" class="tw"/>
 <use xlink:href="#star" x="147" y="64" class="tw"/>
 <use xlink:href="#star" x="75" y="80" class="tw"/>
-<rect x="106" y="95" width="20" height="2" fill="#101127" opacity=".7"/>
-<g transform="translate(116 83)">
-<g class="bob" style="animation-delay:-0s">
-<rect x="-6" y="9" width="4" height="3" fill="#101127" />
-<rect x="2" y="9" width="4" height="3" fill="#101127" />
-<path fill="#5694ef" d="M-8 7v-9h2v-3h12v3h2v10H5v2H-5V8h-3z" />
-<path fill="#91e9ff" d="M-8 3v-6h2v-2h3v-2h5v2h4v2h2v6zM-10 5h3v4h-3zM7 5h3v4H7z" />
-<rect x="-6" y="-2" width="12" height="7" fill="#101127" />
-<rect x="-3" y="7" width="6" height="1" fill="#f8eff6" />
-<path fill="#f8eff6" d="M-4 1h2v3h-2zM2 1h2v3h-2z" class="eyes" style="animation-delay:-0s"/>
-</g>
-</g>
-<rect x="132" y="95" width="20" height="2" fill="#101127" opacity=".7"/>
-<g transform="translate(142 83)">
-<g class="bob" style="animation-delay:-0.8s">
-<rect x="-6" y="9" width="4" height="3" fill="#101127" />
-<rect x="2" y="9" width="4" height="3" fill="#101127" />
-<path fill="#7768d8" d="M-9 8v-5h2v-6h3v-3h8v3h3v6h2v5H5v2H-5V8z" />
-<path fill="#67fcd7" d="M-9 6V3h2v-6h3v-4h8v4h3v6h2v3H6V4H4V0H2v-3h-4v3h-2v4h-2v2z" />
-<rect x="-5" y="0" width="10" height="7" fill="#101127" />
-<rect x="-2" y="-11" width="4" height="2" fill="#ffad75" />
-<path fill="#f8eff6" d="M-4 1h2v3h-2zM2 1h2v3h-2z" class="eyes" style="animation-delay:-1.2s"/>
-</g>
-</g>
-<rect x="158" y="95" width="20" height="2" fill="#101127" opacity=".7"/>
-<g transform="translate(168 83)">
-<g class="bob" style="animation-delay:-1.6s">
-<rect x="-6" y="9" width="4" height="3" fill="#101127" />
-<rect x="2" y="9" width="4" height="3" fill="#101127" />
-<path fill="#ff976a" d="M-9-4h3v-3h2v3h3v-4h2v4h3v-3h2v3h3v4h3v3H9v3h2v3H8V7H6v3H-6V7h-2v2h-3V6h2V3h-3V0h3z" />
-<rect x="-7" y="-2" width="14" height="1" fill="#ffc184" />
-<path fill="#101127" d="M-4 1h2v3h-2zM2 1h2v3h-2z" class="eyes" style="animation-delay:-2.4s"/>
-</g>
-</g>
 <path fill="#101127" d="M15 93h26v2h7v4H20v-2h-5z" />
 <rect x="16" y="92" width="25" height="3" fill="#5d538b" />
 <rect x="19" y="93" width="20" height="1" fill="#ffad75" />
