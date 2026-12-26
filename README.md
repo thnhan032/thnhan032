@@ -1,4 +1,4 @@
-![Hi, I'm Nhan. Full-stack engineer at a desk overlooking the city on a rainy night.](https://raw.githubusercontent.com/thnhan032/thnhan032/5ecde38dcf5490b7f75a5c4810cb387dba1f881e/night-shift.svg)
+![Hi, I'm Nhan. Full-stack engineer at a desk overlooking the city on a rainy night.](https://raw.githubusercontent.com/thnhan032/thnhan032/8d7296bd91f9b8c93f0960470b35e8b96c3cab40/night-shift.svg)
 
 ### ⚡ Currently
 
